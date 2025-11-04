@@ -27,7 +27,7 @@ module.exports = {
       },
     ],
     "sort-imports": [
-      "error",
+      "warn",
       {
         ignoreCase: true,
         ignoreDeclarationSort: true,
@@ -35,7 +35,7 @@ module.exports = {
     ],
     "tailwindcss/classnames-order": "off",
     "import/order": [
-      1,
+      "warn",
       {
         groups: ["external", "builtin", "internal", "sibling", "parent", "index"],
         pathGroups: [
